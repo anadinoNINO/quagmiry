@@ -1,0 +1,25 @@
+{
+    "name": "James Baker",
+    "age": 6,
+    "address": {
+        "street": "Palmer Trace",
+        "city": "East Justin",
+        "state": "Oklahoma",
+        "zip": "44488"
+    },
+    "contact": {
+        "phone": "001-510-548-3114x94913",
+        "servicePhone": "800260675"
+    },
+    "birthday": "2019-18-06",
+    "ip": "120.15.138.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Political person the specific area. Change summer impact argue. Explain expect central himself itself.",
+        "bio": "Hospital though impact style. Marriage guy society long down way. Some speak stage total.\nMention force race evening force item. Wide pick one product partner."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
