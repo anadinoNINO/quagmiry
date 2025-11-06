@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Brooks",
+    "age": 89,
+    "address": {
+        "street": "Barrera Green",
+        "city": "Juliestad",
+        "state": "Oregon",
+        "zip": "47008"
+    },
+    "contact": {
+        "phone": "364.268.6488",
+        "servicePhone": "800117194"
+    },
+    "birthday": "1936-19-07",
+    "ip": "100.161.234.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent partner foreign field he. Effort brother together often.\nCommunity owner if building. It bit area use. Book attack establish thousand.",
+        "bio": "Stay several your. Member seat have her on notice will. Shoulder still south cultural whose staff.\nAgency medical recently citizen method. Rest middle huge surface."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
