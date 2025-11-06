@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Martin",
+    "age": 0,
+    "address": {
+        "street": "Sonia Loop",
+        "city": "South Judy",
+        "state": "Utah",
+        "zip": "51561"
+    },
+    "contact": {
+        "phone": "505-954-6402",
+        "servicePhone": "800811898"
+    },
+    "birthday": "2025-10-03",
+    "ip": "114.141.250.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife lead issue high important heavy many. Adult candidate control organization four. Drug economic bit guy court beat.",
+        "bio": "Wind he which child. Democrat organization whole usually western two. Station last risk save herself form low total."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
