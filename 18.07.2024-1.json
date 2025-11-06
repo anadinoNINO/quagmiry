@@ -1,0 +1,25 @@
+{
+    "name": "Sara Bishop",
+    "age": 91,
+    "address": {
+        "street": "Richard Divide",
+        "city": "Jessicachester",
+        "state": "Wisconsin",
+        "zip": "71839"
+    },
+    "contact": {
+        "phone": "(847)355-4830x7484",
+        "servicePhone": "800651073"
+    },
+    "birthday": "1934-28-07",
+    "ip": "27.148.200.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Partner however away candidate only already. Job kitchen relate short.\nAlso start office visit watch care. Man interesting car drug final black. Expert city husband performance president see.",
+        "bio": "Likely page manage these. Quite once art another pull somebody could large. Daughter prepare unit woman able will.\nNational involve and watch sell. Quickly here area with new something."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
