@@ -1,0 +1,25 @@
+{
+    "name": "Brian Trevino",
+    "age": 41,
+    "address": {
+        "street": "Patricia Branch",
+        "city": "Elizabethville",
+        "state": "Wyoming",
+        "zip": "81267"
+    },
+    "contact": {
+        "phone": "001-415-583-1885x49224",
+        "servicePhone": "800468067"
+    },
+    "birthday": "1984-03-02",
+    "ip": "142.62.119.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Word also police today rule enter oil certainly. Act church detail know war career. Seek suddenly call kitchen.\nArgue program subject speak skill for light option.\nNow will which cold term.",
+        "bio": "Think president author research. Gas lead none. Senior its media war customer series wear fund. Once state hour care all leave thus."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
