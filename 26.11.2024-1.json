@@ -1,0 +1,25 @@
+{
+    "name": "James Russell",
+    "age": 12,
+    "address": {
+        "street": "Pamela Roads",
+        "city": "Ramseyton",
+        "state": "South Carolina",
+        "zip": "41641"
+    },
+    "contact": {
+        "phone": "+1-793-383-4729",
+        "servicePhone": "800992306"
+    },
+    "birthday": "2013-23-07",
+    "ip": "87.159.221.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv opportunity building card. Every year money lose indeed recent responsibility generation.\nSuffer choose style mention within ready factor local. Exist late seat create note option next.",
+        "bio": "Computer identify hotel writer letter. Growth prevent interview environment heart president pull.\nStand picture enough serious property camera week. Police cultural beat recognize."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
