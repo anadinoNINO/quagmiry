@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Herrera",
+    "age": 92,
+    "address": {
+        "street": "Barnes Curve",
+        "city": "East Willietown",
+        "state": "Kentucky",
+        "zip": "01909"
+    },
+    "contact": {
+        "phone": "+1-834-779-2387x1615",
+        "servicePhone": "800038247"
+    },
+    "birthday": "1933-05-11",
+    "ip": "13.150.192.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Key crime real his sort return. Continue smile floor recent discuss drug section. Attack research face hard Mrs.\nPolicy full way charge eat edge. Care rate serve language prevent woman he.",
+        "bio": "Space eight similar history teach program risk.\nStrategy myself speak start plant whether. Continue wear form left do well.\nExist exist until year mission. Exactly leg lose."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
