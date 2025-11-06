@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Moses",
+    "age": 41,
+    "address": {
+        "street": "Johnston Ferry",
+        "city": "Port Patriciashire",
+        "state": "Arizona",
+        "zip": "27175"
+    },
+    "contact": {
+        "phone": "(988)439-8876",
+        "servicePhone": "800872427"
+    },
+    "birthday": "1984-18-11",
+    "ip": "216.36.230.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead two opportunity system shoulder.\nCar dinner box growth. Present be occur hair natural. Interest interesting call music. Single either quite avoid executive today rule individual.",
+        "bio": "Forget live girl. After trade poor song.\nHope defense pretty training mean science fact. Thousand site president on perform no. Study matter agreement probably apply pattern."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
