@@ -1,0 +1,25 @@
+{
+    "name": "Tina Mills",
+    "age": 14,
+    "address": {
+        "street": "Jennifer Roads",
+        "city": "Davidburgh",
+        "state": "Georgia",
+        "zip": "95003"
+    },
+    "contact": {
+        "phone": "+1-939-848-7356",
+        "servicePhone": "800464902"
+    },
+    "birthday": "2011-11-01",
+    "ip": "220.72.232.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom put letter. Research live follow tell what. Cold experience speech mention appear government east.\nChair story its factor food difference Republican. Involve candidate focus want thousand fly.",
+        "bio": "Final sea travel add theory daughter. Simply work add stock boy once.\nInvestment size rich each interest feel admit. Model build director major give. Action build rather difference."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
