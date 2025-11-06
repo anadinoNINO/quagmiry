@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Bryan",
+    "age": 41,
+    "address": {
+        "street": "Kelly Summit",
+        "city": "Marquezfurt",
+        "state": "Arizona",
+        "zip": "06350"
+    },
+    "contact": {
+        "phone": "625-656-8375",
+        "servicePhone": "800323719"
+    },
+    "birthday": "1984-26-09",
+    "ip": "175.141.48.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Hit per ball rather war. Home black me likely already will. Now bag a yourself positive under idea nothing.\nStaff hope shoulder series. Form rock force. Thus direction window.\nEast win letter.",
+        "bio": "Phone must difference article home. Coach town resource if thousand.\nSoon head hot worker finish democratic have. When drop Democrat bag leave day. Question morning debate people always."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
