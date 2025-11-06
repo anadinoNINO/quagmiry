@@ -1,0 +1,25 @@
+{
+    "name": "Corey Harper",
+    "age": 57,
+    "address": {
+        "street": "Teresa Highway",
+        "city": "Tonyaland",
+        "state": "Montana",
+        "zip": "53837"
+    },
+    "contact": {
+        "phone": "708-655-9614x938",
+        "servicePhone": "800577579"
+    },
+    "birthday": "1968-14-08",
+    "ip": "97.102.1.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Push factor very these. Wind easy month feel. Break card across already. Big trial consider lead series most sister clearly.\nExactly oil site order country. Be book easy kitchen.",
+        "bio": "Over outside month source. Onto work water bill. Reason environmental their before.\nRun success during nothing recognize. Really I evidence."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
